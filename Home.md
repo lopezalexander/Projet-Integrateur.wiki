@@ -22,7 +22,7 @@ Technology Used:
 - Android Themes
 
 
-![Midway_Login](https://user-images.githubusercontent.com/24557038/205134941-cd8410d6-c96d-435d-a3cc-a52dd5350108.jpg | width=100)
+<img src="https://user-images.githubusercontent.com/24557038/205134941-cd8410d6-c96d-435d-a3cc-a52dd5350108.jpg" width="100">
 ![Midway_LangindPage](https://user-images.githubusercontent.com/24557038/205134938-39ad9ea8-85b8-49b1-ae97-d0de29667c40.png)
 
 
